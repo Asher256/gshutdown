@@ -1,6 +1,6 @@
 * Website: https://www.asher256.com/projects/gshutdown/
 * Git repository: http://github.com/Asher256/gshutdown
-* Authors: [Asher256](https://github.com/Asher256/archalien), Maxime Cheramy, and contributors (See AUTHORS file).
+* Authors: [Asher256](https://www.asher256.com/), Maxime Cheramy, and contributors (See AUTHORS file).
 
 ## Description:
 
@@ -17,7 +17,7 @@ GShutdown is a shutdown utility that allows scheduling the shutdown or restart o
 
 ## Compilation:
 ```
-apt-get install libgtk2.0-dev libglib2.0-dev libnotify-dev	
+apt-get install libgtk2.0-dev libglib2.0-dev libnotify-dev
 ./configure && make
 sudo make install
 ```
@@ -53,6 +53,4 @@ can compile the source code without it:
 ```
 
 ## Tips:
-
 Middle click on the systray icon opens the immediate action menu.
-
